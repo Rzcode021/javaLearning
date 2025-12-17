@@ -24,8 +24,7 @@ public class twodarray {
             }
         }
 
-        
-
+    
 
             System.out.println("Sum of two arrays is:");
         for(int i=0; i<m; i++){
